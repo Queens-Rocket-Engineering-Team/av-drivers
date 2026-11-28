@@ -1,0 +1,12 @@
+[submodule "threadx"]
+	path = threadx
+	url = https://github.com/eclipse-threadx/threadx.git
+[submodule "Drivers/STM32F1xx_HAL_Driver"]
+	path = Drivers/STM32F1xx_HAL_Driver
+	url = https://github.com/STMicroelectronics/stm32f1xx-hal-driver.git
+[submodule "Drivers/CMSIS/Device/ST/STM32F1xx"]
+	path = Drivers/CMSIS/Device/ST/STM32F1xx
+	url = https://github.com/STMicroelectronics/cmsis-device-f1.git
+[submodule "Drivers/CMSIS/Core"]
+	path = Drivers/CMSIS/Core
+	url = https://github.com/STMicroelectronics/cmsis-core.git
