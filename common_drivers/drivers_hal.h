@@ -3,7 +3,7 @@
 
 // Chooses HAL version based on the boards macros 
 
-#if defined(STM32F1)
+#if defined(STM32F1xx)
 
     #include "stm32f1xx_hal.h"
 
