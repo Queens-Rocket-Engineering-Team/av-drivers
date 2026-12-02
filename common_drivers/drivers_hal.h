@@ -1,13 +1,13 @@
 #ifndef DRIVERS_HAL_H
 #define DRIVERS_HAL_H
 
-// Checks for the predefined macros by the board to determine the HAL version
+// Chooses HAL version based on the boards macros 
 
-#if defined(STM32F103xB)
+#if defined(STM32F1)
 
     #include "stm32f1xx_hal.h"
 
-#elif defined(STM32H743xx)
+#elif defined(STM32H7xx)
 
     #include "stm32h7xx_hal.h"
 
